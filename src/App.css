@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&display=swap');
+@import "tailwindcss";
+
+body {
+  font-family: "Heebo", sans-serif !important;
+}
+@theme {
+  --text-custom-xl:22px;
+  --text-custom-2xl:26px;
+  --text-custom-3xl:30px;
+ --text-custom-4xl:44px;
+ --color-dark-blue:#21243D;
+ --color-light-red:#FF6464;
+ --color-light-blue:#EDF7FA;
+ --color-sky-blue:#00A8CC;
+}
